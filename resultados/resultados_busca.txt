@@ -1,0 +1,24 @@
+Query: "déficit fiscal e endividamento do governo"
+    id                                                                                    titulo        categoria     score
+53  57                      Governo bloqueia R$ 15 bilhões do Orçamento para cumprir meta fiscal  Contas Públicas  0.858831
+38  40                           Governo central tem déficit primário de R$ 18,4 bilhões em maio  Contas Públicas  0.855060
+37  39  Projeção de déficit primário para 2025 sobe para 0,7% do PIB, mostra consenso de mercado  Contas Públicas  0.852071
+
+Query: "queda da atividade industrial"
+    id                                                                   titulo            categoria     score
+45  48  Produção industrial recua 0,9% em abril e interrompe sequência de altas  Atividade Econômica  0.885473
+59  63     Indústria fecha vagas em dois meses seguidos, mostram dados do Caged  Mercado de Trabalho  0.874370
+40  42     IPA agropecuário recua e reduz pressão sobre os preços ao consumidor                  NaN  0.850117
+
+Query: "valorização do dólar e impacto nas exportações"
+    id                                                           titulo               categoria     score
+5    6  Real tem a maior desvalorização entre moedas emergentes em 2024  Setor Externo e Câmbio  0.840119
+21  22     Dólar fecha acima de R$ 5,50 com aversão a risco no exterior                     NaN  0.834791
+23  24     Balança comercial tem superávit de US$ 8,3 bilhões em agosto  Setor Externo e Câmbio  0.830316
+
+Query: "o aumento do pib no brasil"
+    id                                                                  titulo            categoria     score
+29  30  PIB cresce 0,8% no primeiro trimestre e supera expectativas do mercado  Atividade Econômica  0.851353
+56  60                    Dívida bruta do governo geral sobe para 78,1% do PIB                  NaN  0.849122
+41  43       IBC-Br indica expansão de 0,3% da atividade econômica em setembro  Atividade Econômica  0.843609
+
